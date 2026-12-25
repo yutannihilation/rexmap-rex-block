@@ -1,0 +1,12 @@
+# Dependencies; bun.lock is kept in git
+node_modules/
+
+# Python caches from the test
+__pycache__/
+*.pyc
+
+# Working notes: reviews, plans and evidence
+.tmp/
+
+# macOS
+.DS_Store

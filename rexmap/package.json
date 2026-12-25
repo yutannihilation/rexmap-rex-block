@@ -1,0 +1,9 @@
+{
+  "name": "rexmap",
+  "private": true,
+  "type": "module",
+  "description": "Map viewer block for Rex, drawn with ml2drender",
+  "dependencies": {
+    "@ml2drender/node": "^1.1.0"
+  }
+}
