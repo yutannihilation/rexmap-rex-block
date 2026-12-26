@@ -5,7 +5,7 @@
 -- init.lua:   rex.plugin { name = "rexmap", module = "rexmap.viewer" }
 -- Open it:    rex block new rexmap.map.viewer
 --             rex block new rexmap.map.viewer '{"geojson":"/data/parcels.geojson"}'
---             rex block new rexmap.map.viewer '{"style":"https://example.com/style.json","lng":139.767,"lat":35.681,"zoom":4}'
+--             rex block new rexmap.map.viewer '{"style":"https://tiles.openfreemap.org/styles/liberty","lng":139.767,"lat":35.681,"zoom":4}'
 --
 -- This uses Rex's experimental Lua block API (server 1.1.0-preview.2 or later), which is not documented yet.
 local style = rex.tui.style

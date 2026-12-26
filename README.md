@@ -51,7 +51,7 @@ To remove the block, delete the line, `~/.config/rex/rexmap/` and `~/.cache/rexm
 ```sh
 rex block new rexmap.map.viewer
 rex block new rexmap.map.viewer '{"geojson":"/data/parcels.geojson"}'
-rex block new rexmap.map.viewer '{"style":"https://example.com/style.json","lng":139.767,"lat":35.681,"zoom":4}'
+rex block new rexmap.map.viewer '{"style":"https://tiles.openfreemap.org/styles/liberty","lng":139.767,"lat":35.681,"zoom":4}'
 ```
 
 | Option | Meaning |
