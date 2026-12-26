@@ -49,9 +49,9 @@ To remove the block, delete the line, `~/.config/rex/rexmap/` and `~/.cache/rexm
 ## Use
 
 ```sh
-rex block new mierune.map.viewer
-rex block new mierune.map.viewer '{"geojson":"/data/parcels.geojson"}'
-rex block new mierune.map.viewer '{"style":"https://example.com/style.json","lng":139.767,"lat":35.681,"zoom":4}'
+rex block new rexmap.map.viewer
+rex block new rexmap.map.viewer '{"geojson":"/data/parcels.geojson"}'
+rex block new rexmap.map.viewer '{"style":"https://example.com/style.json","lng":139.767,"lat":35.681,"zoom":4}'
 ```
 
 | Option | Meaning |

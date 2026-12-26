@@ -43,7 +43,7 @@ if command -v rex >/dev/null 2>&1; then
   # On two lines: under "set -e", a check that fails in "check && reload" would not stop the script.
   rex config check
   rex config reload
-  echo "Open a map with: rex block new mierune.map.viewer"
+  echo "Open a map with: rex block new rexmap.map.viewer"
 else
   echo "rex is not in PATH. Run in a Rex terminal: rex config check && rex config reload"
 fi

@@ -3,9 +3,9 @@
 -- The picture comes from mapd.mjs (ml2drender, no GPU) and is drawn with half blocks: two pixels for each cell.
 --
 -- init.lua:   rex.plugin { name = "rexmap", module = "rexmap.viewer" }
--- Open it:    rex block new mierune.map.viewer
---             rex block new mierune.map.viewer '{"geojson":"/data/parcels.geojson"}'
---             rex block new mierune.map.viewer '{"style":"https://example.com/style.json","lng":139.767,"lat":35.681,"zoom":4}'
+-- Open it:    rex block new rexmap.map.viewer
+--             rex block new rexmap.map.viewer '{"geojson":"/data/parcels.geojson"}'
+--             rex block new rexmap.map.viewer '{"style":"https://example.com/style.json","lng":139.767,"lat":35.681,"zoom":4}'
 --
 -- This uses Rex's experimental Lua block API (server 1.1.0-preview.2 or later), which is not documented yet.
 local style = rex.tui.style
@@ -233,7 +233,7 @@ keys.left, keys.right, keys.up, keys.down = keys.h, keys.l, keys.k, keys.j
 keys["="], keys["-"], keys["0"] = keys.i, keys.o, keys.f
 
 rex.block_type {
-  name = "mierune.map.viewer",
+  name = "rexmap.map.viewer",
   title = "Map",
   description = "A map drawn from a MapLibre style with ml2drender, and a GeoJSON file on top of it.",
   options = {
